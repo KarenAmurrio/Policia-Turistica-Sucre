@@ -65,7 +65,7 @@
     "imagen": "./assets/museos/catedral.webp",
     "horarios": [
       { "dias": "Monday to Friday", "horas": "10:00 - 12:00 / 15:00 - 17:00" },
-      { "dias": "Saturday", "horas": "10:00 - 12:00" }
+      { "dias": "Saturday", "horas": "15:00 - 18:30" }
     ],
     "costos": [
       { "concepto": "Nationals", "precio": "15 Bs" },
