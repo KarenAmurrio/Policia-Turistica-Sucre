@@ -56,7 +56,7 @@
     ],
     "costos": [
       { "concepto": "Nacionales", "precio": "15 Bs" },
-      { "concepto": "Extranjeros", "precio": "25 Bs" }
+      { "concepto": "Extranjeros", "precio": "40 Bs" }
     ]
   },
   {
@@ -83,11 +83,12 @@
     "descripcion": "Antiguo convento de estilo neoclásico con impresionante terraza desde donde se contempla el paisaje de la ciudad blanca de Sucre.",
     "imagen": "./assets/museos/san-felipe-neri.webp",
     "horarios": [
-      { "dias": "Lunes a Sábados", "horas": "14:30 - 18:00" }
+      { "dias": "Lunes a Sábados", "horas": "14:30 - 17:30" }
     ],
     "costos": [
-      { "concepto": "Extranjeros", "precio": "20 Bs" },
-      { "concepto": "Nacionales", "precio": "15 Bs" }
+      { "concepto": "Extranjeros", "precio": "30 Bs" },
+      { "concepto": "Nacionales", "precio": "25 Bs" },
+      { "concepto": "Niños de 6 a 12 años", "precio": "8 Bs" }
     ]
   },
   {
@@ -164,8 +165,9 @@
       { "dias": "Lunes", "horas": "Cerrado" }
     ],
     "costos": [
-      { "concepto": "Extranjeros", "precio": "30 Bs" },
-      { "concepto": "Nacionales", "precio": "10 Bs" },
+      { "concepto": "Extranjeros", "precio": "50 Bs" },
+      { "concepto": "Nacionales", "precio": "20 Bs" },
+      { "concepto": "Niños (5 a 12 años)", "precio": "10 Bs" },
       { "concepto": "Permiso Cámara", "precio": "5 Bs" }
     ]
   },
@@ -241,11 +243,11 @@
     "imagen": "./assets/museos/comunicacion-subterraneos.webp",
     "horarios": [
       { "dias": "Lunes a Viernes", "horas": "09:00 - 12:30 / 14:30 - 18:30" },
-      { "dias": "Sábados", "horas": "09:20 - 12:00" }
+      { "dias": "Sábados", "horas": "09:20 - 12:30" }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "15 Bs" },
-      { "concepto": "Extranjeros", "precio": "40 Bs" },
+      { "concepto": "Nacionales", "precio": "30 Bs" },
+      { "concepto": "Extranjeros", "precio": "70 Bs" },
       { "concepto": "Niños (12 a 18 años)", "precio": "15 Bs" },
       { "concepto": "Menores de 12 años", "precio": "Gratis" }
     ]
@@ -321,12 +323,16 @@
     "descripcion": "Exposición de la historia bélica de Bolivia con armamento, uniformes y documentos de los conflictos del Pacífico, Chaco y Acre.",
     "imagen": "./assets/museos/historico-militar.webp",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "08:30 - 12:00 / 14:00 - 16:30" }
+      { "dias": "Lunes a Viernes", "horas": "08:30 - 12:00 / 14:30 - 17:30" },
+      { "dias": "Sábados y Domingos", "horas": "09:00 - 13:00" }
     ],
     "costos": [
       { "concepto": "Nacionales", "precio": "10 Bs" },
       { "concepto": "Extranjeros", "precio": "15 Bs" },
-      { "concepto": "Niños", "precio": "5 Bs" }
+      { "concepto": "Niños (Hasta 14 años)", "precio": "5 Bs" },
+      {  "concepto": "Permiso Cámara", "precio": "5 Bs" },
+      { "concepto": "Vestimento de Militar", "precio": "5 Bs" }
+      
     ]
   }
 ]
