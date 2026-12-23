@@ -1,338 +1,1096 @@
 [
   {
     "id": "museo-historico-policial",
-    "nombre": "Museo Histórico Policial",
-    "mapaUrl": "https://maps.app.goo.gl/dgVWuZv7rGdLn2er7",
-    "descripcion": "Muestra la evolución de la Policía Boliviana a través de piezas, uniformes, documentos y armas desde la época prehispánica hasta la actualidad.",
+    "nombre": {
+      "es": "Museo Histórico Policial",
+      "en": "Police History Museum"
+    },
+    "descripcion": {
+      "es": "Muestra la evolución de la Policía Boliviana a través de piezas, uniformes, documentos y armas desde la época prehispánica hasta la actualidad.",
+      "en": "Traces the evolution of the Bolivian Police Force through artifacts, uniforms, documents, and weapons from pre-Hispanic times to the present day."
+    },
     "imagen": "./assets/museos/historico-policial.webp",
+    "mapaUrl": "https://maps.app.goo.gl/dgVWuZv7rGdLn2er7",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "08:30 - 12:00 / 14:30 - 18:00" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "08:30 - 12:00 / 14:30 - 18:00"
+      }
     ],
     "costos": [
-      { "concepto": "General", "precio": "Entrada libre (por Bicentenario)" }
+      {
+        "concepto": {
+          "es": "General",
+          "en": "General"
+        },
+        "precio": {
+          "es": "Entrada libre (por Bicentenario)",
+          "en": "Free admission (for Bicentennial)"
+        }
+      }
     ]
   },
   {
     "id": "san-francisco",
-    "nombre": "Templo Museo San Francisco de Asís",
-    "mapaUrl": "https://maps.google.com/?q=Templo+San+Francisco+Sucre",
-    "descripcion": "Un histórico templo colonial famoso por sus impresionantes criptas subterráneas y sus cubiertas de tejas. En el tejado disfrutarás de las mejores vistas panorámicas de la ciudad.",
+    "nombre": {
+      "es": "Templo Museo San Francisco de Asís",
+      "en": "San Francisco de Asís Temple Museum"
+    },
+    "descripcion": {
+      "es": "Un histórico templo colonial famoso por sus impresionantes criptas subterráneas y sus cubiertas de tejas. En el tejado disfrutarás de las mejores vistas panorámicas de la ciudad.",
+      "en": "A historic colonial church famous for its impressive underground crypts and tiled roofs. From the roof, you'll enjoy the best panoramic views of the city."
+    },
     "imagen": "./assets/museos/san-francisco.jpg",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Templo%20Museo%20San%20Francisco%20de%20As%C3%ADs%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJ1cbNNDTP-5MR2uyapeFr1tE",
     "horarios": [
-      { "dias": "Lunes a Sábados", "horas": "09:00 - 12:00 / 15:00 - 17:00" }
+      {
+        "dias": {
+          "es": "Lunes a Sábados",
+          "en": "Monday to Saturday"
+        },
+        "horas": "09:00 - 12:00 / 15:00 - 17:00"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "15 Bs" },
-      { "concepto": "Extranjeros", "precio": "20 Bs" },
-      { "concepto": "Estudiantes", "precio": "10 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "15 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "20 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Estudiantes",
+          "en": "Students"
+        },
+        "precio": "10 Bs"
+      }
     ]
   },
   {
     "id": "casa-libertad",
-    "nombre": "Casa de la Libertad",
-    "mapaUrl": "https://maps.google.com/?q=Casa+de+la+Libertad+Sucre",
-    "descripcion": "Edificio histórico donde se firmó el Acta de la Independencia de Bolivia. Alberga salas con objetos coloniales y retratos de la historia nacional.",
+    "nombre": {
+      "es": "Casa de la Libertad",
+      "en": "Freedom House (Casa de la Libertad)"
+    },
+    "descripcion": {
+      "es": "Edificio histórico donde se firmó el Acta de la Independencia de Bolivia. Alberga salas con objetos coloniales y retratos de la historia nacional.",
+      "en": "Historic building where the Bolivian Declaration of Independence was signed. Houses rooms filled with colonial artifacts and portraits from national history."
+    },
     "imagen": "./assets/museos/casa-libertad.jpg",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Casa%20de%20la%20Libertad%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJ0cCewUjP-5MR2IBxqSlVsW0",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "08:30 - 16:30" },
-      { "dias": "Sábados y Domingos", "horas": "09:00 - 13:00" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "08:30 - 16:30"
+      },
+      {
+        "dias": {
+          "es": "Sábados y Domingos",
+          "en": "Saturday and Sunday"
+        },
+        "horas": "09:00 - 13:00"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "20 Bs" },
-      { "concepto": "Extranjeros", "precio": "50 Bs" },
-      { "concepto": "Menores de 15 años no pagan", "precio": "" },
-      { "concepto": "Permiso para fotos/video", "precio": "10 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "20 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "50 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Menores de 15 años no pagan",
+          "en": "Free for children under 15"
+        },
+        "precio": ""
+      },
+      {
+        "concepto": {
+          "es": "Permiso para fotos/video",
+          "en": "Photo/Video Permit"
+        },
+        "precio": "10 Bs"
+      }
     ]
   },
   {
     "id": "asur",
-    "nombre": "Museo ASUR",
-    "mapaUrl": "https://maps.google.com/?q=Museo+ASUR+Sucre",
-    "descripcion": "Muestra del arte textil indígena de las culturas Jalq'a y Tarabuco, resaltando sus técnicas ancestrales y la riqueza de sus diseños.",
+    "nombre": {
+      "es": "Museo ASUR",
+      "en": "ASUR Museum"
+    },
+    "descripcion": {
+      "es": "Muestra del arte textil indígena de las culturas Jalq'a y Tarabuco, resaltando sus técnicas ancestrales y la riqueza de sus diseños.",
+      "en": "Exhibits indigenous textile art from the Jalq'a and Tarabuco cultures, highlighting their ancestral techniques and rich designs."
+    },
     "imagen": "./assets/museos/asur.jpg",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20ASUR%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJUXhb2DDP-5MRrzs52tIrx1I",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "09:00 - 12:15 / 14:30 - 18:00" },
-      { "dias": "Sábados", "horas": "09:00 - 12:00  / 14:30 - 18:00" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "09:00 - 12:15 / 14:30 - 18:00"
+      },
+      {
+        "dias": {
+          "es": "Sábados",
+          "en": "Saturday"
+        },
+        "horas": "09:00 - 12:00 / 14:30 - 18:00"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "15 Bs" },
-      { "concepto": "Extranjeros", "precio": "40 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "15 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "40 Bs"
+      }
     ]
   },
   {
     "id": "catedral-metropolitana",
-    "nombre": "Catedral Metropolitana",
-    "mapaUrl": "https://maps.google.com/?q=Catedral+Metropolitana+Sucre",
-    "descripcion": "Estructura monumental de arquitectura renacentista y barroca con una rica colección de arte sacro e imaginería religiosa.",
+    "nombre": {
+      "es": "Catedral Metropolitana",
+      "en": "Metropolitan Cathedral"
+    },
+    "descripcion": {
+      "es": "Estructura monumental de arquitectura renacentista y barroca con una rica colección de arte sacro e imaginería religiosa.",
+      "en": "A monumental structure featuring Renaissance and Baroque architecture with a rich collection of sacred art and religious imagery."
+    },
     "imagen": "./assets/museos/catedral.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Catedral%20Metropolitana%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJhXzoQzbP-5MRRUY5DUdXoZc",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "09:00 - 12:00 / 15:00 - 18:30" },
-      { "dias": "Sábados", "horas": "15:00 - 18:30" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "09:00 - 12:00 / 15:00 - 18:30"
+      },
+      {
+        "dias": {
+          "es": "Sábados",
+          "en": "Saturday"
+        },
+        "horas": "15:00 - 18:30"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "20 Bs" },
-      { "concepto": "Extranjeros", "precio": "30 Bs" },
-      { "concepto": "Niños (5 a 12 años)", "precio": "5 Bs" },
-      { "concepto": "Menores de 5 años no pagan", "precio": "" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "20 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "30 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños (5 a 12 años)",
+          "en": "Children (5 to 12 years)"
+        },
+        "precio": "5 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Menores de 5 años no pagan",
+          "en": "Free for children under 5"
+        },
+        "precio": ""
+      }
     ]
   },
   {
     "id": "san-felipe-neri",
-    "nombre": "San Felipe de Neri",
-    "mapaUrl": "https://maps.google.com/?q=San+Felipe+Neri+Sucre",
-    "descripcion": "Antiguo convento de estilo neoclásico con impresionante terraza desde donde se contempla el paisaje de la ciudad blanca de Sucre.",
+    "nombre": {
+      "es": "San Felipe de Neri",
+      "en": "San Felipe de Neri"
+    },
+    "descripcion": {
+      "es": "Antiguo convento de estilo neoclásico con impresionante terraza desde donde se contempla el paisaje de la ciudad blanca de Sucre.",
+      "en": "Former Neoclassical convent featuring an impressive rooftop terrace overlooking the white city landscape of Sucre."
+    },
     "imagen": "./assets/museos/san-felipe-neri.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=San%20Felipe%20de%20Neri%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJFUN3zTfP-5MRMxx51TRgYHM",
     "horarios": [
-      { "dias": "Lunes a Sábados", "horas": "14:30 - 17:30" }
+      {
+        "dias": {
+          "es": "Lunes a Sábados",
+          "en": "Monday to Saturday"
+        },
+        "horas": "14:30 - 17:30"
+      }
     ],
     "costos": [
-      { "concepto": "Extranjeros", "precio": "30 Bs" },
-      { "concepto": "Nacionales", "precio": "25 Bs" },
-      { "concepto": "Niños de 6 a 12 años", "precio": "8 Bs" }
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "30 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "25 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños de 6 a 12 años",
+          "en": "Children (6 to 12 years)"
+        },
+        "precio": "8 Bs"
+      }
     ]
   },
   {
     "id": "recoleta",
-    "nombre": "Museo Franciscano del Convento de La Recoleta",
-    "mapaUrl": "https://maps.google.com/?q=Convento+de+La+Recoleta+Sucre",
-    "descripcion": "Hermoso complejo ubicado al pie del cerro Churuquella con colecciones de pintura colonial de los siglos XVI a XIX y jardines con el famoso milenario cedro.",
+    "nombre": {
+      "es": "Museo Franciscano del Convento de La Recoleta",
+      "en": "Franciscan Museum of La Recoleta Convent"
+    },
+    "descripcion": {
+      "es": "Hermoso complejo ubicado al pie del cerro Churuquella con colecciones de pintura colonial de los siglos XVI a XIX y jardines con el famoso milenario cedro.",
+      "en": "Beautiful complex at the foot of Churuquella hill featuring collections of 16th to 19th-century colonial paintings and gardens housing the famous ancient cedar tree."
+    },
     "imagen": "./assets/museos/recoleta.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20Franciscano%20del%20Convento%20de%20La%20Recoleta%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJ3V_jrjvP-5MRsyyM33nUSFU",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "09:00 - 11:30 / 14:30 - 16:30" },
-      { "dias": "Sábados", "horas": "09:00 - 11:30" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "09:00 - 11:30 / 14:30 - 16:30"
+      },
+      {
+        "dias": {
+          "es": "Sábados",
+          "en": "Saturday"
+        },
+        "horas": "09:00 - 11:30"
+      }
     ],
     "costos": [
-      { "concepto": "Extranjeros", "precio": "20 Bs" },
-      { "concepto": "Nacionales", "precio": "15 Bs" },
-      { "concepto": "Niños", "precio": "5 Bs" }
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "20 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "15 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños",
+          "en": "Children"
+        },
+        "precio": "5 Bs"
+      }
     ]
   },
   {
     "id": "santa-clara",
-    "nombre": "Museo Santa Clara",
-    "mapaUrl": "https://maps.google.com/?q=Museo+Santa+Clara+Sucre",
-    "descripcion": "El histórico convento posee valiosas muestras de arte colonial y reliquias de las monjas Clarisas, así como un tranquilo patio colonial.",
+    "nombre": {
+      "es": "Museo Santa Clara",
+      "en": "Santa Clara Museum"
+    },
+    "descripcion": {
+      "es": "El histórico convento posee valiosas muestras de arte colonial y reliquias de las monjas Clarisas, así como un tranquilo patio colonial.",
+      "en": "This historic convent houses valuable colonial artwork and relics of the Poor Clare nuns, as well as a peaceful colonial courtyard."
+    },
     "imagen": "./assets/museos/santa-clara.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20Santa%20Clara%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJjaYBKjfP-5MRefqsw0-6hkI",
     "horarios": [
-      { "dias": "Lunes a Sábados", "horas": "10:00 - 12:30 / 16:00 - 17:30" }
+      {
+        "dias": {
+          "es": "Lunes a Sábados",
+          "en": "Monday to Saturday"
+        },
+        "horas": "10:00 - 12:30 / 16:00 - 17:30"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "20 Bs" },
-      { "concepto": "Extranjeros", "precio": "25 Bs" },
-      { "concepto": "Niños (Menores a 11 años)", "precio": "5 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "20 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "25 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños (Menores a 11 años)",
+          "en": "Children (under 11)"
+        },
+        "precio": "5 Bs"
+      }
     ]
   },
   {
     "id": "santa-teresa",
-    "nombre": "Museo Convento Santa Teresa",
-    "mapaUrl": "https://maps.google.com/?q=Convento+Santa+Teresa+Sucre",
-    "descripcion": "Monasterio de clausura de las Carmelitas Descalzas que conserva valiosas piezas religiosas y muestra la austera vida de las monjas desde el siglo XVII.",
+    "nombre": {
+      "es": "Museo Convento Santa Teresa",
+      "en": "Santa Teresa Convent Museum"
+    },
+    "descripcion": {
+      "es": "Monasterio de clausura de las Carmelitas Descalzas que conserva valiosas piezas religiosas y muestra la austera vida de las monjas desde el siglo XVII.",
+      "en": "A cloistered monastery of the Discalced Carmelites that preserves valuable religious items and showcases the austere lifestyle of the nuns since the 17th century."
+    },
     "imagen": "./assets/museos/santa-teresa.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20Convento%20Santa%20Teresa%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJbfrpp2fP-5MRRrBm2j9Mopc",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "09:00 - 12:00 / 14:30 - 17:00" },
-      { "dias": "Sábados", "horas": "09:00 - 12:00" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "09:00 - 12:00 / 14:30 - 17:00"
+      },
+      {
+        "dias": {
+          "es": "Sábados",
+          "en": "Saturday"
+        },
+        "horas": "09:00 - 12:00"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "15 Bs" },
-      { "concepto": "Extranjeros", "precio": "30 Bs" },
-      { "concepto": "Estudiantes", "precio": "10 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "15 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "30 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Estudiantes",
+          "en": "Students"
+        },
+        "precio": "10 Bs"
+      }
     ]
   },
   {
     "id": "museo-chocolate",
-    "nombre": "Museo del Chocolate",
-    "mapaUrl": "https://maps.google.com/?q=Museo+del+Chocolate+Paraati+Sucre",
-    "descripcion": "Un espacio dedicado a la tradición chocolatera de la ciudad, donde aprenderás sobre la historia, transformación del cacao y elaboración del chocolate.",
+    "nombre": {
+      "es": "Museo del Chocolate",
+      "en": "Chocolate Museum"
+    },
+    "descripcion": {
+      "es": "Un espacio dedicado a la tradición chocolatera de la ciudad, donde aprenderás sobre la historia, transformación del cacao y elaboración del chocolate.",
+      "en": "A space dedicated to the city's chocolate-making tradition, where you can learn about history, cocoa processing, and chocolate crafting."
+    },
     "imagen": "./assets/museos/chocolate.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20del%20Chocolate%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJraMPSCjP-5MRahW2-OeFMuQ",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "09:30 - 12:00 / 14:30 - 18:30" },
-      { "dias": "Sábados", "horas": "09:30 - 12:00 / 15:00 - 17:30" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "09:30 - 12:00 / 14:30 - 18:30"
+      },
+      {
+        "dias": {
+          "es": "Sábados",
+          "en": "Saturday"
+        },
+        "horas": "09:30 - 12:00 / 15:00 - 17:30"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "10 Bs" },
-      { "concepto": "Extranjeros", "precio": "15 Bs" },
-      { "concepto": "Niños", "precio": "5 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "10 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "15 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños",
+          "en": "Children"
+        },
+        "precio": "5 Bs"
+      }
     ]
   },
   {
     "id": "parque-cretacico",
-    "nombre": "Parque Cretácico",
-    "mapaUrl": "https://maps.google.com/?q=Parque+Cretacico+Cal+Orcko+Sucre",
-    "descripcion": "Sitio paleontológico único con la mayor cantidad de huellas de dinosaurio del planeta, maquetas a tamaño real y Museo Paleontológico.",
+    "nombre": {
+      "es": "Parque Cretácico",
+      "en": "Cretaceous Park"
+    },
+    "descripcion": {
+      "es": "Sitio paleontológico único con la mayor cantidad de huellas de dinosaurio del planeta, maquetas a tamaño real y Museo Paleontológico.",
+      "en": "A unique paleontological site boasting the world's largest concentration of dinosaur footprints, life-sized replicas, and a Paleontological Museum."
+    },
     "imagen": "./assets/museos/parque-cretacico.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20Cret%C3%A1cico%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJ8Q7GRR3J-5MRWkVsK-B6Wy8",
     "horarios": [
-      { "dias": "Martes a Domingo", "horas": "09:00 - 17:00" },
-      { "dias": "Lunes", "horas": "Cerrado" }
+      {
+        "dias": {
+          "es": "Martes a Domingo",
+          "en": "Tuesday to Sunday"
+        },
+        "horas": "09:00 - 17:00"
+      },
+      {
+        "dias": {
+          "es": "Lunes",
+          "en": "Monday"
+        },
+        "horas": {
+          "es": "Cerrado",
+          "en": "Closed"
+        }
+      }
     ],
     "costos": [
-      { "concepto": "Extranjeros", "precio": "50 Bs" },
-      { "concepto": "Nacionales", "precio": "20 Bs" },
-      { "concepto": "Niños (5 a 12 años)", "precio": "10 Bs" },
-      { "concepto": "Permiso Cámara", "precio": "5 Bs" }
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "50 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "20 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños (5 a 12 años)",
+          "en": "Children (5 to 12 years)"
+        },
+        "precio": "10 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Permiso Cámara",
+          "en": "Camera Permit"
+        },
+        "precio": "5 Bs"
+      }
     ]
   },
   {
     "id": "museo-tesoro",
-    "nombre": "Museo del Tesoro",
-    "mapaUrl": "https://maps.google.com/?q=Museo+del+Tesoro+Sucre",
-    "descripcion": "Centro de interpretación de las piedras preciosas, orfebrería y minería de Bolivia, ubicado en una hermosa casona del centro histórico.",
+    "nombre": {
+      "es": "Museo del Tesoro",
+      "en": "Treasure Museum"
+    },
+    "descripcion": {
+      "es": "Centro de interpretación de las piedras preciosas, orfebrería y minería de Bolivia, ubicado en una hermosa casona del centro histórico.",
+      "en": "An interpretation center for gemstones, goldsmithing, and mining in Bolivia, located inside a beautiful mansion in the historic center."
+    },
     "imagen": "./assets/museos/museo-tesoro.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20del%20Tesoro%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJsXMHeTbP-5MRyMBgpitsxiY",
     "horarios": [
-      { "dias": "Lunes a Domingo", "horas": "09:00 - 12:30 / 15:00 - 18:30" }
+      {
+        "dias": {
+          "es": "Lunes a Domingo",
+          "en": "Monday to Sunday"
+        },
+        "horas": "09:00 - 12:30 / 15:00 - 18:30"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "25 Bs" },
-      { "concepto": "Extranjeros", "precio": "35 Bs" },
-      { "concepto": "Estudiantes / Niños", "precio": "15 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "25 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "35 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Estudiantes / Niños",
+          "en": "Students / Children"
+        },
+        "precio": "15 Bs"
+      }
     ]
   },
   {
     "id": "museo-charcas",
-    "nombre": "Museo Colonial Charcas",
-    "mapaUrl": "https://maps.google.com/?q=Museo+Charcas+Sucre",
-    "descripcion": "Posee galerías de arte virreinal, arte moderno y una impresionante sección antropológica con momias y objetos arqueológicos prehispánicos.",
+    "nombre": {
+      "es": "Museo Colonial Charcas",
+      "en": "Charcas Colonial Museum"
+    },
+    "descripcion": {
+      "es": "Posee galerías de arte virreinal, arte moderno y una impresionante sección antropológica con momias y objetos arqueológicos prehispánicos.",
+      "en": "Features art galleries of viceregal and modern art alongside an impressive anthropological section with mummies and pre-Hispanic artifacts."
+    },
     "imagen": "./assets/museos/charcas.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20Colonial%20Charcas%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJ9cfipzfP-5MRPXJb-6WgHfI",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "08:30 - 12:00 / 14:30 - 18:00" },
-      { "dias": "Sábados", "horas": "09:00 - 12:00" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "08:30 - 12:00 / 14:30 - 18:00"
+      },
+      {
+        "dias": {
+          "es": "Sábados",
+          "en": "Saturday"
+        },
+        "horas": "09:00 - 12:00"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "20 Bs" },
-      { "concepto": "Extranjeros", "precio": "45 Bs" },
-      { "concepto": "Estudiantes", "precio": "2 Bs" },
-      { "concepto": "Estudiantes Universitarios", "precio": "5 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "20 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "45 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Estudiantes",
+          "en": "Students"
+        },
+        "precio": "2 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Estudiantes Universitarios",
+          "en": "University Students"
+        },
+        "precio": "5 Bs"
+      }
     ]
   },
   {
     "id": "museo-alfredo-gutierrez-valenzuela",
-    "nombre": "Museo Dr. Alfredo Gutiérrez Valenzuela",
-    "mapaUrl": "https://maps.google.com/?q=Plaza+25+de+mayo+N22+Sucre",
-    "descripcion": "Muestra el estilo de vida discreto y aristocrático del siglo XIX e inicios del XX con colecciones de porcelana, cristalería, esculturas y muebles antiguos.",
+    "nombre": {
+      "es": "Museo Dr. Alfredo Gutiérrez Valenzuela",
+      "en": "Dr. Alfredo Gutiérrez Valenzuela Museum"
+    },
+    "descripcion": {
+      "es": "Muestra el estilo de vida discreto y aristocrático del siglo XIX e inicios del XX con colecciones de porcelana, cristalería, esculturas y muebles antiguos.",
+      "en": "Displays the discreet, aristocratic lifestyle of the 19th and early 20th centuries through collections of porcelain, glassware, sculptures, and antique furniture."
+    },
     "imagen": "./assets/museos/gutierrez-valenzuela.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20Dr.%20Alfredo%20Guti%C3%A9rrez%20Valenzuela%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJ8do3WTbP-5MRoVvzZtzre1c",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "09:00 - 12:30 / 14:30 - 18:30" },
-      { "dias": "Sábados", "horas": "09:30 - 12:00" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "09:00 - 12:30 / 14:30 - 18:30"
+      },
+      {
+        "dias": {
+          "es": "Sábados",
+          "en": "Saturday"
+        },
+        "horas": "09:30 - 12:00"
+      }
     ],
     "costos": [
-      { "concepto": "Extranjeros", "precio": "20 Bs" },
-      { "concepto": "Nacionales", "precio": "10 Bs" },
-      { "concepto": "Niños", "precio": "2 Bs" }
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "20 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "10 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños",
+          "en": "Children"
+        },
+        "precio": "2 Bs"
+      }
     ]
   },
   {
     "id": "museo-costumbrista-mariano-deheza",
-    "nombre": "Museo Costumbrista Dr. Mariano Deheza",
-    "mapaUrl": "https://maps.google.com/?q=San+Alberto+N156+Sucre",
-    "descripcion": "Recrea ambientes coloniales y republicanos con vestuario tradicional, platería y piezas históricas del siglo XIX y XX.",
+    "nombre": {
+      "es": "Museo Costumbrista Dr. Mariano Deheza",
+      "en": "Dr. Mariano Deheza Costumbrista Museum"
+    },
+    "descripcion": {
+      "es": "Recrea ambientes coloniales y republicanos con vestuario tradicional, platería y piezas históricas del siglo XIX y XX.",
+      "en": "Recreates colonial and republican settings using traditional clothing, silverware, and historical artifacts from the 19th and 20th centuries."
+    },
     "imagen": "./assets/museos/mariano-deheza.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20Costumbrista%20Dr.%20Mariano%20Deheza%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJZz-PvDbP-5MRGeTKz9V4F8g",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "09:00 - 12:30 / 14:30 - 18:30" },
-      { "dias": "Sábados", "horas": "09:30 - 12:00" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "09:00 - 12:30 / 14:30 - 18:30"
+      },
+      {
+        "dias": {
+          "es": "Sábados",
+          "en": "Saturday"
+        },
+        "horas": "09:30 - 12:00"
+      }
     ],
     "costos": [
-      { "concepto": "Extranjeros", "precio": "20 Bs" },
-      { "concepto": "Nacionales", "precio": "10 Bs" },
-      { "concepto": "Estudiantes", "precio": "2 Bs" }
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "20 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "10 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Estudiantes",
+          "en": "Students"
+        },
+        "precio": "2 Bs"
+      }
     ]
   },
   {
     "id": "museo-comunicacion-subterraneos",
-    "nombre": "Museo de la Comunicación y Subterráneos Secretos",
-    "mapaUrl": "https://maps.google.com/?q=Plazuela+Libertad+N20+Sucre",
-    "descripcion": "Un recorrido por la historia del periodismo y los medios de comunicación que incluye túneles subterráneos de piedra y momias coloniales.",
+    "nombre": {
+      "es": "Museo de la Comunicación y Subterráneos Secretos",
+      "en": "Museum of Communication and Secret Tunnels"
+    },
+    "descripcion": {
+      "es": "Un recorrido por la historia del periodismo y los medios de comunicación que incluye túneles subterráneos de piedra y momias coloniales.",
+      "en": "A journey through the history of journalism and media that includes underground stone tunnels and colonial mummies."
+    },
     "imagen": "./assets/museos/comunicacion-subterraneos.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20de%20la%20Comunicaci%C3%B3n%20y%20Subterr%C3%A1neos%20Secretos%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJFTCmDgDP-5MRkfYf9V9Gf8k",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "09:00 - 12:30 / 14:30 - 18:30" },
-      { "dias": "Sábados", "horas": "09:20 - 12:30" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "09:00 - 12:30 / 14:30 - 18:30"
+      },
+      {
+        "dias": {
+          "es": "Sábados",
+          "en": "Saturday"
+        },
+        "horas": "09:20 - 12:30"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "30 Bs" },
-      { "concepto": "Extranjeros", "precio": "70 Bs" },
-      { "concepto": "Niños (12 a 18 años)", "precio": "15 Bs" },
-      { "concepto": "Menores de 12 años", "precio": "Gratis" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "30 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "70 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños (12 a 18 años)",
+          "en": "Children (12 to 18 years)"
+        },
+        "precio": "15 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Menores de 12 años",
+          "en": "Under 12 years old"
+        },
+        "precio": {
+          "es": "Gratis",
+          "en": "Free"
+        }
+      }
     ]
   },
   {
     "id": "castillo-de-la-glorieta",
-    "nombre": "Castillo de la Glorieta",
-    "mapaUrl": "https://maps.google.com/?q=Castillo+de+la+Glorieta+Sucre",
-    "descripcion": "Monumento arquitectónico único que combina estilos gótico, barroco y árabe, residencia histórica de los príncipes de La Glorieta.",
+    "nombre": {
+      "es": "Castillo de la Glorieta",
+      "en": "La Glorieta Castle"
+    },
+    "descripcion": {
+      "es": "Monumento arquitectónico único que combina estilos gótico, barroco y árabe, residencia histórica de los príncipes de La Glorieta.",
+      "en": "A unique architectural monument combining Gothic, Baroque, and Moorish styles; former home of the Prince and Princess of La Glorieta."
+    },
     "imagen": "./assets/museos/castillo-glorieta.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Castillo%20de%20la%20Glorieta%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJU__7enbP-5MRovjx4ik4Yig",
     "horarios": [
-      { "dias": "Martes a Sábado", "horas": "09:00 - 17:00" },
-      { "dias": "Domingos y Feriados", "horas": "09:00 - 16:00" }
+      {
+        "dias": {
+          "es": "Martes a Sábado",
+          "en": "Tuesday to Saturday"
+        },
+        "horas": "09:00 - 17:00"
+      },
+      {
+        "dias": {
+          "es": "Domingos y Feriados",
+          "en": "Sundays and Holidays"
+        },
+        "horas": "09:00 - 16:00"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "15 Bs" },
-      { "concepto": "Extranjeros", "precio": "25 Bs" },
-      { "concepto": "Niños", "precio": "5 Bs" },
-      { "concepto": "Realidad Virtual", "precio": "10 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "15 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "25 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños",
+          "en": "Children"
+        },
+        "precio": "5 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Realidad Virtual",
+          "en": "Virtual Reality"
+        },
+        "precio": "10 Bs"
+      }
     ]
   },
   {
     "id": "palacete-de-la-florida",
-    "nombre": "Palacete de La Florida",
-    "mapaUrl": "https://maps.google.com/?q=Zona+La+Florida+Sucre",
-    "descripcion": "Residencia de la época republicana del expresidente Aniceto Arce con pinturas murales originales y jardines de estilo clásico.",
+    "nombre": {
+      "es": "Palacete de La Florida",
+      "en": "La Florida Mansion"
+    },
+    "descripcion": {
+      "es": "Residencia de la época republicana del expresidente Aniceto Arce con pinturas murales originales y jardines de estilo clásico.",
+      "en": "Republican-era estate of former Bolivian President Aniceto Arce featuring original wall paintings and classic-style gardens."
+    },
     "imagen": "./assets/museos/palacete-florida.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Palacete%20de%20La%20Florida%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJv4vL-nHP-5MR2F0WnaSRx3c",
     "horarios": [
-      { "dias": "Martes a Sábado", "horas": "09:00 - 17:00" },
-      { "dias": "Domingos y Feriados", "horas": "09:00 - 16:00" }
+      {
+        "dias": {
+          "es": "Martes a Sábado",
+          "en": "Tuesday to Saturday"
+        },
+        "horas": "09:00 - 17:00"
+      },
+      {
+        "dias": {
+          "es": "Domingos y Feriados",
+          "en": "Sundays and Holidays"
+        },
+        "horas": "09:00 - 16:00"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "10 Bs" },
-      { "concepto": "Extranjeros", "precio": "15 Bs" },
-      { "concepto": "Niños", "precio": "5 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "10 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "15 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños",
+          "en": "Children"
+        },
+        "precio": "5 Bs"
+      }
     ]
   },
   {
     "id": "mirador-de-la-mansarda",
-    "nombre": "Mirador de la Mansarda",
-    "mapaUrl": "https://maps.google.com/?q=Plaza+25+de+mayo+N10+Sucre",
-    "descripcion": "Ubicado en la Gobernación de Chuquisaca, ofrece una de las mejores vistas panorámicas de la Plaza 25 de Mayo y el casco histórico.",
+    "nombre": {
+      "es": "Mirador de la Mansarda",
+      "en": "Mansarda Viewpoint"
+    },
+    "descripcion": {
+      "es": "Ubicado en la Gobernación de Chuquisaca, ofrece una de las mejores vistas panorámicas de la Plaza 25 de Mayo y el casco histórico.",
+      "en": "Located inside the Government Building of Chuquisaca, it offers one of the finest panoramic views of 25 de Mayo Square and the historic center."
+    },
     "imagen": "./assets/museos/mirador-mansarda.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Mirador%20de%20la%20Mansarda%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJ49S-YwDP-5MRGBY_u3uLcDQ",
     "horarios": [
-      { "dias": "Martes a Viernes", "horas": "08:00 - 12:00 / 14:30 - 18:30" },
-      { "dias": "Sábados", "horas": "09:00 - 17:00" },
-      { "dias": "Domingos y Feriados", "horas": "09:00 - 16:00" }
+      {
+        "dias": {
+          "es": "Martes a Viernes",
+          "en": "Tuesday to Friday"
+        },
+        "horas": "08:00 - 12:00 / 14:30 - 18:30"
+      },
+      {
+        "dias": {
+          "es": "Sábados",
+          "en": "Saturday"
+        },
+        "horas": "09:00 - 17:00"
+      },
+      {
+        "dias": {
+          "es": "Domingos y Feriados",
+          "en": "Sundays and Holidays"
+        },
+        "horas": "09:00 - 16:00"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "10 Bs" },
-      { "concepto": "Extranjeros", "precio": "15 Bs" },
-      { "concepto": "Niños (6 a 12 años)", "precio": "5 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "10 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "15 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños (6 a 12 años)",
+          "en": "Children (6 to 12 years)"
+        },
+        "precio": "5 Bs"
+      }
     ]
   },
   {
     "id": "museo-instituto-medico-sucre",
-    "nombre": "Museo del Instituto Médico Sucre",
-    "mapaUrl": "https://maps.google.com/?q=Calle+San+Alberto+N30+Sucre",
-    "descripcion": "Exhibe maquetas didácticas de 1896, piezas anátomo-patológicas, animales disecados e instrumental histórico de la medicina.",
+    "nombre": {
+      "es": "Museo del Instituto Médico Sucre",
+      "en": "Sucre Medical Institute Museum"
+    },
+    "descripcion": {
+      "es": "Exhibe maquetas didácticas de 1896, piezas anátomo-patológicas, animales disecados e instrumental histórico de la medicina.",
+      "en": "Exhibits educational scale models from 1896, anatomical specimens, taxidermy animals, and historical medical instruments."
+    },
     "imagen": "./assets/museos/instituto-medico.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20del%20Instituto%20M%C3%A9dico%20Sucre%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJj4F3JgDP-5MR7ZdC5euwMcU",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "09:00 - 12:00 / 15:00 - 18:00" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "09:00 - 12:00 / 15:00 - 18:00"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales y Extranjeros", "precio": "10 Bs" },
-      { "concepto": "Niños", "precio": "5 Bs" }
+      {
+        "concepto": {
+          "es": "Nacionales y Extranjeros",
+          "en": "Nationals and Foreigners"
+        },
+        "precio": "10 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños",
+          "en": "Children"
+        },
+        "precio": "5 Bs"
+      }
     ]
   },
   {
     "id": "museo-militar-de-la-nacion",
-    "nombre": "Museo Histórico Militar de la Nación",
-    "mapaUrl": "https://maps.google.com/?q=Calle+Ravelo+N1+Sucre",
-    "descripcion": "Exposición de la historia bélica de Bolivia con armamento, uniformes y documentos de los conflictos del Pacífico, Chaco y Acre.",
+    "nombre": {
+      "es": "Museo Histórico Militar de la Nación",
+      "en": "National Military History Museum"
+    },
+    "descripcion": {
+      "es": "Exposición de la historia bélica de Bolivia con armamento, uniformes y documentos de los conflictos del Pacífico, Chaco y Acre.",
+      "en": "An exhibition of Bolivia's military history featuring weaponry, uniforms, and documents from the Pacific, Chaco, and Acre conflicts."
+    },
     "imagen": "./assets/museos/historico-militar.webp",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20Hist%C3%B3rico%20Militar%20de%20la%20Naci%C3%B3n%2C%20Sucre%2C%20Bolivia&query_place_id=ChIJtw-IzDXP-5MRlDuV2uqB0vg",
     "horarios": [
-      { "dias": "Lunes a Viernes", "horas": "08:30 - 12:00 / 14:30 - 17:30" },
-      { "dias": "Sábados y Domingos", "horas": "09:00 - 13:00" }
+      {
+        "dias": {
+          "es": "Lunes a Viernes",
+          "en": "Monday to Friday"
+        },
+        "horas": "08:30 - 12:00 / 14:30 - 17:30"
+      },
+      {
+        "dias": {
+          "es": "Sábados y Domingos",
+          "en": "Saturday and Sunday"
+        },
+        "horas": "09:00 - 13:00"
+      }
     ],
     "costos": [
-      { "concepto": "Nacionales", "precio": "10 Bs" },
-      { "concepto": "Extranjeros", "precio": "15 Bs" },
-      { "concepto": "Niños (Hasta 14 años)", "precio": "5 Bs" },
-      {  "concepto": "Permiso Cámara", "precio": "5 Bs" },
-      { "concepto": "Vestimento de Militar", "precio": "5 Bs" }
-      
+      {
+        "concepto": {
+          "es": "Nacionales",
+          "en": "Nationals"
+        },
+        "precio": "10 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Extranjeros",
+          "en": "Foreigners"
+        },
+        "precio": "15 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Niños (Hasta 14 años)",
+          "en": "Children (up to 14)"
+        },
+        "precio": "5 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Permiso Cámara",
+          "en": "Camera Permit"
+        },
+        "precio": "5 Bs"
+      },
+      {
+        "concepto": {
+          "es": "Vestimenta militar",
+          "en": "Military costume"
+        },
+        "precio": "5 Bs"
+      }
     ]
   }
 ]

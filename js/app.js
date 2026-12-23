@@ -30,18 +30,22 @@ const traducciones = {
         modalGuiaPdfNombre: "Guia_Seguridad_Turistica_Sucre.pdf",
         modalGuiaBtn: "DESCARGAR GUÍA EN PDF",
         modalMuseosTitulo: "Información de Museos",
-        modalMuseosBtn: "DESCARGAR GUÍA EN PDF",
+        modalMuseosBtn: "DESCARGAR GUÍA EN PDF (2,7 MB)",
         verUbicacion: "Ver Ubicación",
         horarios: "Horarios",
         costos: "Costos",
         errorCarga: "Error al cargar la información de museos.",
         oficinaTitulo: "Atención Presencial e Información",
-// En traducciones.es:
-oficinaTitulo: "Atención Presencial e Información",
-oficinaNombre: "Oficina Central - Policía Turística",
-oficinaDireccion: "Al lado de Fundación Pachamama",
-oficinaHorario: "Atención y Orientación al Turista • Sucre, Bolivia",
-oficinaBtn: "Abrir en Google Maps"
+        oficinaNombre: "Oficina Central - Policía Turística",
+        oficinaDireccion: "Al lado de Fundación Pachamama",
+        oficinaHorario: "Atención y Orientación al Turista • Sucre, Bolivia",
+        oficinaBtn: "Abrir en Google Maps",
+        btnEmergTitulo: "Teléfonos de Emergencia",
+        btnEmergSub: "Policía Turística y Radio Patrullas 110",
+        modalEmergTitulo: "Teléfonos de Emergencia",
+        modalEmergSub: "Toca un número para llamar • 24 / 7",
+        emerg110: "Emergencias Policía",
+        foto: "Foto"
     },
     en: {
         subtituloHeader: "Bolivian Police • Sucre, Bolivia",
@@ -65,17 +69,22 @@ oficinaBtn: "Abrir en Google Maps"
         modalGuiaPdfNombre: "Tourist_Safety_Guide_Sucre.pdf",
         modalGuiaBtn: "DOWNLOAD PDF GUIDE",
         modalMuseosTitulo: "Museum Information",
-        modalMuseosBtn: "DOWNLOAD GUIDE IN PDF",
+        modalMuseosBtn: "DOWNLOAD GUIDE IN PDF (2.7 MB, Spanish)",
         verUbicacion: "View Location",
         horarios: "Opening Hours",
         costos: "Admission Rates",
         errorCarga: "Failed to load museum information.",
-// En traducciones.en:
-oficinaTitulo: "In-Person Information & Assistance",
-oficinaNombre: "Tourist Police Main Office",
-oficinaDireccion: "Next to Pachamama Foundation",
-oficinaHorario: "Tourist Support & Information • Sucre, Bolivia",
-oficinaBtn: "Open in Google Maps"
+        oficinaTitulo: "In-Person Information & Assistance",
+        oficinaNombre: "Tourist Police Main Office",
+        oficinaDireccion: "Next to Pachamama Foundation",
+        oficinaHorario: "Tourist Support & Information • Sucre, Bolivia",
+        oficinaBtn: "Open in Google Maps",
+        btnEmergTitulo: "Emergency Phone Numbers",
+        btnEmergSub: "Tourist Police and Patrol Dispatch 110",
+        modalEmergTitulo: "Emergency Phone Numbers",
+        modalEmergSub: "Tap a number to call • 24 / 7",
+        emerg110: "Police Emergency",
+        foto: "Photo"
     }
 };
 
@@ -208,6 +217,20 @@ function aplicarIdioma(lang) {
     if (polTur) polTur.textContent = t.policiaTuristica;
     document.querySelectorAll('.txt-radio-patrullas').forEach(el => el.textContent = t.radioPatrullas);
 
+    const setTxt = (id, valor) => { const el = document.getElementById(id); if (el) el.textContent = valor; };
+    setTxt('txt-btn-emerg-titulo', t.btnEmergTitulo);
+    setTxt('txt-btn-emerg-sub', t.btnEmergSub);
+    setTxt('txt-modal-emerg-titulo', t.modalEmergTitulo);
+    setTxt('txt-modal-emerg-sub', t.modalEmergSub);
+    setTxt('txt-emerg-110', t.emerg110);
+    setTxt('txt-oficina-titulo', t.oficinaTitulo);
+    setTxt('txt-oficina-nombre', t.oficinaNombre);
+    setTxt('txt-oficina-direccion', t.oficinaDireccion);
+    setTxt('txt-oficina-horario', t.oficinaHorario);
+    setTxt('txt-oficina-btn', t.oficinaBtn);
+    document.querySelectorAll('.carousel-dot').forEach((dot, i) => dot.setAttribute('aria-label', `${t.foto} ${i + 1}`));
+    document.documentElement.lang = lang;
+
     // 5. Modal Guía
     const modGuiaTit = document.getElementById('txt-modal-guia-titulo');
     const modGuiaSub = document.getElementById('txt-modal-guia-sub');
@@ -235,48 +258,61 @@ function aplicarIdioma(lang) {
 }
 
 // --- CARGA DINÁMICA DE MUSEOS ---
+// museos.json guarda cada texto como { "es": "...", "en": "..." }.
+// Los textos que no cambian con el idioma (horas, precios) pueden ser un texto simple.
+let museosCache = null;
+
+function textoEn(valor, lang) {
+    if (valor && typeof valor === 'object') return valor[lang] ?? valor.es ?? '';
+    return valor ?? '';
+}
+
 async function cargarMuseos(lang) {
     const contenedor = document.getElementById('lista-museos');
     if (!contenedor) return;
 
     const t = traducciones[lang];
-    const rutaJson = lang === 'es' ? './assets/museos.json' : './assets/museums.json';
 
     try {
-        const respuesta = await fetch(rutaJson);
-        const museos = await respuesta.json();
+        if (!museosCache) {
+            const respuesta = await fetch('./assets/museos.json');
+            if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
+            museosCache = await respuesta.json();
+        }
 
         contenedor.innerHTML = '';
 
-        museos.forEach(museo => {
+        museosCache.forEach(museo => {
+            const nombre = textoEn(museo.nombre, lang);
+
             const horariosHtml = museo.horarios.map(h => `
-                <p class="text-[11px] italic mt-0.5">${h.dias}</p>
-                <p class="text-xs font-bold text-gray-800">${h.horas}</p>
+                <p class="text-[11px] italic mt-0.5">${textoEn(h.dias, lang)}</p>
+                <p class="text-xs font-bold text-gray-800">${textoEn(h.horas, lang)}</p>
             `).join('');
 
             const costosHtml = museo.costos.map(c => `
-                <p class="text-xs font-semibold text-gray-800"><span class="italic">${c.concepto}</span> ${c.precio}</p>
+                <p class="text-xs font-semibold text-gray-800"><span class="italic">${textoEn(c.concepto, lang)}</span> ${textoEn(c.precio, lang)}</p>
             `).join('');
 
             const tarjeta = document.createElement('div');
             tarjeta.className = "bg-[#C2DFCD] text-gray-900 rounded-2xl p-4 shadow-md border border-policia-dorado/40 space-y-3";
-            
+
             tarjeta.innerHTML = `
-                <h3 class="text-lg font-black text-center leading-tight text-gray-900">${museo.nombre}</h3>
-                
+                <h3 class="text-lg font-black text-center leading-tight text-gray-900">${nombre}</h3>
+
                 <div class="grid grid-cols-5 gap-3 items-center">
                     <div class="col-span-2 rounded-xl overflow-hidden shadow aspect-square bg-gray-200">
-                        <img src="${museo.imagen}" alt="${museo.nombre}" class="w-full h-full object-cover" loading="lazy">
+                        <img src="${museo.imagen}" alt="${nombre}" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    
+
                     <div class="col-span-3 flex flex-col justify-between space-y-2">
                         <p class="text-[11px] leading-tight font-medium text-gray-800">
-                            ${museo.descripcion}
+                            ${textoEn(museo.descripcion, lang)}
                         </p>
 
-                        <a href="${museo.mapaUrl}" target="_blank" rel="noopener noreferrer" 
+                        <a href="${museo.mapaUrl}" target="_blank" rel="noopener noreferrer"
                            class="w-full py-2 px-3 bg-gradient-to-r from-[#1C3A27] to-[#2E4F36] hover:from-[#142A1C] hover:to-[#223B28] text-amber-300 font-extrabold text-[11px] rounded-xl shadow flex items-center justify-center gap-1.5 transition-all active:scale-95 border border-amber-300/30 tracking-wide">
-                            <svg class="w-3.5 h-3.5 fill-current text-amber-300 shrink-0" viewBox="0 0 24 24">
+                            <svg class="w-3.5 h-3.5 fill-current text-amber-300 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                                 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
                             </svg>
                             <span>${t.verUbicacion}</span>
@@ -359,6 +395,20 @@ window.addEventListener('popstate', function() {
         modal.classList.add('hidden');
     });
     document.body.style.overflow = 'auto';
+});
+
+// --- ACCESIBILIDAD CON TECLADO ---
+function activarConTeclado(evento, elemento) {
+    if (evento.key === 'Enter' || evento.key === ' ') {
+        evento.preventDefault();
+        elemento.click();
+    }
+}
+
+document.addEventListener('keydown', (evento) => {
+    if (evento.key !== 'Escape') return;
+    const abierto = document.querySelector('.modal-container.flex');
+    if (abierto) closeModal(abierto.id);
 });
 
 // --- INICIALIZACIÓN ---
